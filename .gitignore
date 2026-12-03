@@ -1,0 +1,13 @@
+# 构建产物
+template-x86_64.iso
+kernel/bin-*
+kernel/obj-*
+kernel/deps
+# 临时测试产物
+1
+*.out
+
+# 编辑器临时文件
+*.kate-swp
+*.swp
+*~
